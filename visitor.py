@@ -15,7 +15,7 @@ from Crypto.Cipher import AES
 from Crypto.Util.Padding import pad
 from google.protobuf import json_format
 from google.protobuf.internal.decoder import _DecodeVarint, _DecodeVarint32
-from app import app
+
 
 try:
     import jwt as pyjwt
