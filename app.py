@@ -423,11 +423,11 @@ def oauth_guest():
 def get_full_info():
     uid = request.args.get('uid')
     if not uid:
-        return _jsonify({"error": "UID required"}, 400)
+        return jsonify({"error": "UID required"}, 400)
     try:
         uid_int = int(uid)
     except Exception:
-        return _jsonify({"error": "Invalid UID"}, 400)
+        return jsonify({"error": "Invalid UID"}, 400)
 
     async def try_all_regions_parallel():
         tasks = [asyncio.create_task(GetAccountInformation(uid_int, r))

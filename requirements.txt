@@ -1,5 +1,7 @@
 Flask
+flask-cors
 pycryptodome
 requests
-protobuf
+urllib3
 PyJWT
+protobuf
